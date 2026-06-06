@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Flex</title>
+    <style>
+      .flex {
+        background-color: blueviolet;
+        display: flex;
+        flex-wrap:wrap;  /*wrap*/
+        /* flex-direction: row;*/ /*column*/
+        /* flex-direction: row ;  /*column-reverse*/
+    /*  align-items: center;     start,end,center  ->changes from top to bottom */
+     /*  justify-content: center;  start,end,center  ->changes from left to right */
+       /* width: 400px; */
+       height: 500px;
+      }
+       /* div:nth-child(4){
+        flex-grow:1 ;
+      
+      } */
+      div:nth-child(6){
+        /* flex-grow:1 ; */
+        flex-shrink: 1;
+        flex-basis: 20px;
+      }
+      .box {
+        background-color: aqua;
+        height: 40px;
+        width: 40px;
+        margin: 20px;
+        text-align: center;
+      }
+      .boxad{
+         background-color: red;
+        height: 40px;
+        width: 40px;
+        margin: 20px;
+        text-align: center;
+flex-grow:1;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="flex">
+      <div class="box">a</div>
+      <div class="boxad">b</div>
+      <div class="box">c</div>
+      <div class="box">4</div>
+      <div class="box">5</div>
+      <div class="box">f</div>
+      <div class="box">7</div>
+      <div class="box">8</div>
+      <div class="box">9</div>
+      <div class="box">10</div>
+      <div class="box">11</div>
+      <!-- <div class="box">12</div> -->
+      <!-- <div class="box">13</div>
+      <div class="box">14</div> -->
+    </div>
+  </body>
+</html>

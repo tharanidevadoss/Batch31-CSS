@@ -1,0 +1,45 @@
+body{
+    font-family: Finlandica Headline;
+}
+h1{
+    color: red;
+}
+/*Navigation*/
+.nav1 ul{
+    display: flex;
+    list-style-type: none;
+    background-color: black;
+    color: white;
+    padding: 10px;
+}
+.nav1 li{
+   margin-left: 30px;
+}
+.container{
+    display: flex;
+    gap: 10px;
+    padding: 20px;
+}
+.box{
+    flex-grow: 1;
+    padding: 40px;
+    text-align: center;
+}
+.box1{
+    background-color:yellow ;
+}
+.box2{
+    background-color: crimson;
+}
+.box3{
+    background-color: aqua;
+}
+@media(max-width:700px)
+{
+    .nav1 ul{
+        flex-direction: column;
+    }
+    .nav1 li{
+        margin: 10px 0;
+    }
+}

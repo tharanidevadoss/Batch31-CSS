@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grid</title>
+    <style>
+        .one{
+            background-color: aquamarine;
+        }
+        .two{
+            background-color: blueviolet;
+        }
+        .three{
+            background-color: brown;
+        }
+        div{
+            display: grid;
+            /* grid-template-columns: 10% 55% 30%;  */
+            grid-template-columns: 1fr 1fr 1fr;   /* apprximately splits screen*/
+            /* gap: 20px; */
+            column-gap: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <p class="one">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Odit sit expedita culpa quis dolorem officia perferendis maxime quas modi, nostrum repellat adipisci tempora deleniti perspiciatis nobis animi. Sunt, odit voluptate.</p>
+        <p class="two">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quis cupiditate labore quas consequuntur! Enim neque nemo praesentium soluta nisi, ratione vitae laboriosam odit qui aliquid magnam numquam, quis excepturi dolorum!</p>
+        <p class="three">Lorem ipsum dolor sit amet consectetur adipisicing elit. Maiores quam nulla, iusto corrupti unde voluptatum eveniet facere assumenda, autem ex delectus, quisquam aut recusandae illo architecto consequuntur. Debitis, tempora culpa!</p>
+    </div>
+</body>
+</html>

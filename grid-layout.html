@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .layout{
+            display: grid;
+            grid-template-columns: repeat(5,1fr);
+            grid-template-areas:"h h h h h""sb1 mc mc mc sb2""f f f f f" ;
+            grid-template-rows: 10vh 70vh 20vh;
+        }
+        .layout div{
+            display:grid;
+            align-items: center;
+            justify-content: center;
+        }
+        .header{
+            grid-area: h;
+            background-color: blueviolet;
+        }
+        .sidebar1{
+            grid-area: sb1;
+            background-color: crimson;
+        }
+        .maincontent{
+            grid-area: mc;
+            background-color: aquamarine;
+        }
+        .sidebar2{
+            grid-area: sb2;
+            background-color: chocolate;
+        }
+        .footer{
+            grid-area: f;
+            background-color: darkgreen;
+        }
+    </style>
+</head>
+<body>
+    <div class="layout">
+        <div class="header">Header</div>
+        <div class="sidebar1">Sidebar1</div>
+        <div class="maincontent">Main content</div>
+        <div class="sidebar2">Sidebar2</div>
+        <div class="footer">Footer</div>
+    </div>
+</body>
+</html>

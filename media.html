@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Media</title>
+    <style>
+        .box{
+            text-align: center;
+            background-color: pink;
+            color: white;
+            font-size: 20px;
+        }
+        @media(min-width:150px) and (max-width:500px)
+        {
+            .box1{
+                background-color: yellow;
+                display:block;
+            }
+        }
+        @media(min-width:500px) and (max-width:600px)
+        {
+            .box2{
+                background-color: green;
+                display:block;
+            }
+        }
+        @media(min-width:600px) and (max-width:700px)
+        {
+            .box3{
+                background-color: blueviolet;
+                display:block;
+            }
+        }
+        @media(min-width:700px) and (max-width:800px)
+        {
+            .box4{
+                background-color: blue;
+                display:block;
+            }
+        }
+        @media(min-width:800px) and (max-width:1500px)
+        {
+            .box5{
+                background-color: crimson;
+                display:block;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="box box1">Windows</div>
+    <div class="box box2">MacOS</div>
+    <div class="box box3">Linux</div>
+   <div class="box box4">Android</div>
+   <div class="box box5">iOS</div>
+</body>
+</html>

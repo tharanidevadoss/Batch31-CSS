@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Media</title>
+    <style>
+        .one{
+            background-color: aqua;
+        }
+        .two{
+            background-color: chocolate;
+        }
+        .three{
+            background-color: darkseagreen ;
+        }
+        @media(min-width:400px) and (max-width:700px)
+        {
+            div p{
+                float: left;
+                width: 33%;
+            }
+        }
+        @media(min-width:800px) and (max-width:1000px)
+        {
+            div {
+                background-color: grey;
+            }
+        }
+        @media Print{
+            body{
+                font-size: 30px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <p class="one">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Assumenda, sit! Iusto aliquid sint at fuga et perferendis modi numquam officiis consequatur maxime nulla, corrupti soluta? Qui, necessitatibus aperiam? Aut, debitis.</p>
+        <p class="two">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Deserunt amet dolore, distinctio necessitatibus ad unde tenetur beatae at quidem, facere commodi sapiente voluptatibus repellendus enim maxime doloremque veritatis culpa debitis?</p>
+        <p class="three">Lorem ipsum dolor sit amet consectetur adipisicing elit. Sapiente sint ipsa labore maxime magni esse earum ea id. Et nulla repudiandae, veniam ratione nesciunt a nemo rem blanditiis porro accusamus.</p>
+    </div>
+</body>
+</html>
